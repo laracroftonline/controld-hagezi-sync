@@ -44,7 +44,7 @@ names = ["mynetwork", "mynetwork2"]
 "Tiktok Tracker"      = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/native-tracker-tiktok-folder.json"
 "Tiktok Tracker - aggressive" = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/native-tracker-tiktok-aggressive-folder.json"
 "Amazon Tracker" = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/native-tracker-amazon-folder.json"
-"Apple Tracker" =
+"Apple Tracker" = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/native-tracker-apple-folder.json"
 
 
 # =============================================================================
