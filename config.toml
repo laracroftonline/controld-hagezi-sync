@@ -42,7 +42,9 @@ names = ["mynetwork", "mynetwork2"]
 "Known Issues allow"     = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/ultimate-known_issues-allow-folder.json"
 "Spam TLDs allow"     = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/spam-tlds-allow-folder.json"
 "Tiktok Tracker"      = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/native-tracker-tiktok-folder.json"
-
+"Tiktok Tracker - aggressive" = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/native-tracker-tiktok-aggressive-folder.json"
+"Amazon Tracker" = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/native-tracker-amazon-folder.json"
+"Apple Tracker" =
 
 
 # =============================================================================
@@ -60,7 +62,10 @@ mynetwork    = [
   "Referral",
   "Known Issues allow",
   "Spam TLDs allow",
-  "Tiktok Tracker"
+  "Tiktok Tracker",
+  "Tiktok Tracker - aggressive",
+  "Amazon Tracker",
+  "Apple Tracker"
 ]
 mynetwork2 = [
   "Apple PR allow",
@@ -69,5 +74,8 @@ mynetwork2 = [
   "Referral",
   "Known Issues allow",
   "Spam TLDs allow",
-  "Tiktok Tracker"
+  "Tiktok Tracker",
+  "Tiktok Tracker - aggressive",
+  "Amazon Tracker",
+  "Apple Tracker"
 ]
