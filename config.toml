@@ -41,6 +41,9 @@ names = ["mynetwork", "mynetwork2"]
 "Referral"     = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/referral-allow-folder.json"
 "Known Issues allow"     = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/ultimate-known_issues-allow-folder.json"
 "Spam TLDs allow"     = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/spam-tlds-allow-folder.json"
+"Tiktok Tracker"      = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/native-tracker-tiktok-folder.json"
+
+
 
 # =============================================================================
 # PROFILE → FOLDER MAPPINGS
@@ -56,7 +59,8 @@ mynetwork    = [
   "Microsoft Tracker allow",
   "Referral",
   "Known Issues allow",
-  "Spam TLDs allow"
+  "Spam TLDs allow",
+  "Tiktok Tracker"
 ]
 mynetwork2 = [
   "Apple PR allow",
@@ -65,4 +69,5 @@ mynetwork2 = [
   "Referral",
   "Known Issues allow",
   "Spam TLDs allow",
+  "Tiktok Tracker"
 ]
