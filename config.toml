@@ -45,6 +45,17 @@ names = ["mynetwork", "mynetwork2"]
 "Tiktok Tracker - aggressive" = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/native-tracker-tiktok-aggressive-folder.json"
 "Amazon Tracker" = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/native-tracker-amazon-folder.json"
 "Apple Tracker" = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/native-tracker-apple-folder.json"
+"Huawei Tracker" = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/native-tracker-huawei-folder.json"
+"LG webOS Tracker" = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/native-tracker-lgwebos-folder.json"
+"OPPO/Realme Tracker" = "https://github.com/hagezi/dns-blocklists/blob/main/controld/native-tracker-oppo-realme-folder.json"
+"Roku Tracker" = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/native-tracker-roku-folder.json"
+"Samsung Tracker" = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/native-tracker-samsung-folder.json"
+"Vivo Tracker" = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/native-tracker-vivo-folder.json"
+"Xiaomi Tracker" = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/native-tracker-xiaomi-folder.json"
+"No Safesearch Support" = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/nosafesearch-folder.json"
+"Most Abused TLDs" = "https://github.com/hagezi/dns-blocklists/raw/refs/heads/main/controld/spam-tlds-combined-folder.json"
+
+
 
 
 # =============================================================================
@@ -65,7 +76,16 @@ mynetwork    = [
   "Tiktok Tracker",
   "Tiktok Tracker - aggressive",
   "Amazon Tracker",
-  "Apple Tracker"
+  "Apple Tracker",
+  "Huawei Tracker",
+  "LG webOS Tracker",
+  "OPPO/Realme Tracker",
+  "Roku Tracker",
+  "Samsung Tracker",
+  "Vivo Tracker",
+  "Xiaomi Tracker",
+  "No Safesearch Support",
+  "Most Abused TLDs"
 ]
 mynetwork2 = [
   "Apple PR allow",
@@ -77,5 +97,14 @@ mynetwork2 = [
   "Tiktok Tracker",
   "Tiktok Tracker - aggressive",
   "Amazon Tracker",
-  "Apple Tracker"
+  "Apple Tracker",
+  "Huawei Tracker",
+  "LG webOS Tracker",
+  "OPPO/Realme Tracker",
+  "Roku Tracker",
+  "Samsung Tracker",
+  "Vivo Tracker",
+  "Xiaomi Tracker",
+  "No Safesearch Support",
+  "Most Abused TLDs"
 ]
